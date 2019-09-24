@@ -7,7 +7,7 @@ Estimated team capacity:
 64 hours till end of sprint.
 
 Story tasks:
--create main window class
--add buttons and tool bar buttons
--decide and define data structure for changeSet objects
--begin implementation of “longest common subsequence” algorithm (LCS) in the “algorithm.py” module
+create main window class
+add buttons and tool bar buttons
+decide and define data structure for changeSet objects
+begin implementation of “longest common subsequence” algorithm (LCS) in the “algorithm.py” module
