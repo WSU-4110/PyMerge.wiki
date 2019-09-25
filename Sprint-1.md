@@ -19,6 +19,8 @@ Story tasks:
 
 1d. Create table to display the files line by line
 
+1c. Finish PyMerge.py, to allow team to invoke the whole program via command line with/without arguments.
+
 2 IMPLEMENT “longest common subsequence” (LCS) ALGORITHM
 
 2a. Research LCS algorithm
