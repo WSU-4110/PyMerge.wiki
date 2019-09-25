@@ -9,10 +9,20 @@ Estimated team capacity:
 
 Story tasks:
 
-1 create main window class
+1 CREATE GUI
 
-2 add buttons and tool bar buttons
+1a. Create main window class
 
-3 decide and define data structure for changeSet objects
+1b. Create create menu items (file, edit, view ect)
 
-4 begin implementation of “longest common subsequence” algorithm (LCS) in the “algorithm.py” module under “generateChangeSets” function.
+1c. Create buttons (merge left/right, next/previous change, open file left/right.
+
+1d. Create table to display the files line by line
+
+2 IMPLEMENT “longest common subsequence” (LCS) ALGORITHM
+
+2a. Research LCS algorithm
+
+2b. Define the data structure to hold the changes in changeSet class
+
+2c. Implement LCS algorithm in algorithm.generateChangeSet method
