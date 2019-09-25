@@ -28,3 +28,11 @@ Story tasks:
 2c. Define a “compare line” helper function in algorithm class, to compare two lines, it returns “changed” or “differet” enums. 
 
 2d. Implement LCS algorithm or similar, to compare each line, storing the output in changeSet class data structure
+
+
+NOTES
+The changeSet class has been defined, it will be accessed view the “access” method by the GUI team. We will provide a line number, and receive the following: return value: an enum giving us error codes, oChangeType: the enum telling us if it was changed/added, and oData: a string with the code at that line in the code.
+
+The algorithm class has been defined, it will be called by the backend team when we pass them the files and will run the generateChangeSets method. It will receive fileA object, and fileB object. Output will be ochanngeSetA, and ochangeSetB.
+
+Our GUI will display the files side by side in a single table, making them scroll together correctly and be one encapsulated element for ease of use. Merge buttons will do the obvious respectively. 
