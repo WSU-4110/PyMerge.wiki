@@ -25,4 +25,6 @@ Story tasks:
 
 2b. Define the data structure to hold the changes in changeSet class
 
-2c. Implement LCS algorithm in algorithm.generateChangeSet method
+2c. Define a “compare line” helper function in algorithm class, to compare two lines, it returns “changed” or “differet” enums. 
+
+2d. Implement LCS algorithm or similar, to compare each line, storing the output in changeSet class data structure
