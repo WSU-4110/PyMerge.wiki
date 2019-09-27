@@ -19,7 +19,9 @@ Story tasks:
 
 1d. Create table to display the files line by line
 
-1c. Finish PyMerge.py, to allow team to invoke the whole program via command line with/without arguments.
+1e. Finish PyMerge.py, to allow team to invoke the whole program via command line with/without arguments.
+
+1f. Implement fileIO.py to call the correct algorithm object to generate the changeSet objects.
 
 2 IMPLEMENT “longest common subsequence” (LCS) ALGORITHM
 
