@@ -1,0 +1,19 @@
+Our application now opens two files, side by side from the command line. The diff algorithm works, and color codes changes. Including padding which is where dummy lines are added to a file to show the space where lines would be added if a new line from the other file is merged. The algorithm and main window instantiation and layout was a large task but now it is time to implement the functionality that makes this a merge tool.
+
+The buttons/hotkeys/menu items all have the same functionality just in different locations for the user’s convenience.The main window needs other functionality as well to be a rich GUI that users are used to by today’s standards.
+
+**New story**, the user can open the program without files, and open them via an “open file” button or hotkey. The files load as normal. The user can also skip to the lines that need merging with buttons, as well as undo the merges he may have done with the merge buttons in the display table. The user can also open new files and the previously view files will be cleared out.  The user can also save any merges he did to the files. 
+
+John:
+Undo/Redo buttons, diff skip buttons, file open functionality
+Saular:
+File input is not currently sanitized, implement file sanitization so non supported files do not crash the program. The status bar at the bottom of the window is not currently used, providing feedback to the user will help support a rich client experience. 
+Malcolm:
+File writing is a huge task and will require careful coding to make it run correctly, focus on that task as well as supporting the other team members when they need help working with your table QWidget.
+Henry:
+No dialog is available for us to prompt the user, we have no way to let them know if files are incompatable or other issues arrise. Please provide a general purpose pop up widget so we can send messages to the user when we need to. Also, hashing the input line by line will reduce the line size to compare as well as provide a fixed length input for comparison making the algorithm quicker. Please look into hashing the file input for the algorithm. 
+
+
+Other possible tasks to take on if we get ahead:
+support merging whole blocks of code
+support selecting a line or lines and merging them
