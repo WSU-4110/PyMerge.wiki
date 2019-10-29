@@ -1,4 +1,5 @@
 ### Meeting 1 ### 
+
 Oct 8, 2019
 Our application now opens two files, side by side from the command line. The diff algorithm works, and color codes changes. Including padding which is where dummy lines are added to a file to show the space where lines would be added if a new line from the other file is merged. The algorithm and main window instantiation and layout was a large task but now it is time to implement the functionality that makes this a merge tool.
 
@@ -21,6 +22,7 @@ support merging whole blocks of code
 support selecting a line or lines and merging them
 
 ### Meeting 2 ### 
+
 Oct 29, 2019
 Malcolm and Henry meeting again on hash function that Henry implemented. Undo/Redo is hooked up but needs debugging, Malcolm will work on that this weekend. S
 Some bugs discussed:
