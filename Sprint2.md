@@ -19,4 +19,17 @@ Other possible tasks to take on if we get ahead:
 support merging whole blocks of code
 support selecting a line or lines and merging them
 
-### Meeting 2### 
+### Meeting 2 ### 
+
+Malcolm and Henry meeting again on hash function that Henry implemented. Undo/Redo is hooked up but needs debugging, Malcolm will work on that this weekend. S
+Some bugs discussed:
+* Next/Prev diff causes erroneous highlighted (selection) of random text rather than selecting just the line it scrolled to
+*Table smears when scrolled, Malcolm looking into it (this is a visual glitch, hard to describe)
+*Algorithm takes quite a bit of time/file load times
+*file saves does not work
+
+Saular is finishing up status bar stuff. The following events need status messages.
+*user hits any merge button, display “unsaved changes”, and display “changes saved” when save is executed.
+*opening files
+*”’x’ differences found”
+*”file merging” 
