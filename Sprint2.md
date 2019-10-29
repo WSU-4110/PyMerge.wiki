@@ -1,6 +1,7 @@
 ### Meeting 1 ### 
 
 Oct 8, 2019
+
 Our application now opens two files, side by side from the command line. The diff algorithm works, and color codes changes. Including padding which is where dummy lines are added to a file to show the space where lines would be added if a new line from the other file is merged. The algorithm and main window instantiation and layout was a large task but now it is time to implement the functionality that makes this a merge tool.
 
 The buttons/hotkeys/menu items all have the same functionality just in different locations for the user’s convenience.The main window needs other functionality as well to be a rich GUI that users are used to by today’s standards.
@@ -24,6 +25,7 @@ support selecting a line or lines and merging them
 ### Meeting 2 ### 
 
 Oct 29, 2019
+
 Malcolm and Henry meeting again on hash function that Henry implemented. Undo/Redo is hooked up but needs debugging, Malcolm will work on that this weekend. S
 Some bugs discussed:
 * Next/Prev diff causes erroneous highlighted (selection) of random text rather than selecting just the line it scrolled to
@@ -45,7 +47,7 @@ Also, good popup boxes are already added. Maybe a few more
 Malcolm fixed file write bugs, will do a pull soon. John has hide/show buttons done and is ready for pull. Saular has good idea for when user opens the program with no files. The user would get prompted with a custom file browser. Henry and Malcolm discussed hashing lines and the time advantages of possibly converting them to integers for faster comparison.
 
 ## For assignment 5
-1. John 
+1. John User Views two files side by side. He skips around the files and does some merges via the buttons.
 2. Malcolm  User attempts to save any changes with an open session and two valid files. 
 3. Henry  User has a terminal open, and invokes the application. 
 4. Saular User has session open, user runs “open file” from hotkey, or file dropdown.
