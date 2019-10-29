@@ -37,3 +37,10 @@ Saular is finishing up status bar stuff. The following events need status messag
 
 Also, good popup boxes are already added. Maybe a few more
 * unsaved changes popup
+
+
+## For assignment 5
+1. John 
+2. Malcolm  User attempts to save any changes with an open session and two valid files. 
+3. Henry  User has a terminal open, and invokes the application. 
+4. Saular User has session open, user runs “open file” from hotkey, or file dropdown.
