@@ -1,3 +1,4 @@
+### Meeting 1 ### 
 Our application now opens two files, side by side from the command line. The diff algorithm works, and color codes changes. Including padding which is where dummy lines are added to a file to show the space where lines would be added if a new line from the other file is merged. The algorithm and main window instantiation and layout was a large task but now it is time to implement the functionality that makes this a merge tool.
 
 The buttons/hotkeys/menu items all have the same functionality just in different locations for the user’s convenience.The main window needs other functionality as well to be a rich GUI that users are used to by today’s standards.
@@ -17,3 +18,5 @@ No dialog is available for us to prompt the user, we have no way to let them kno
 Other possible tasks to take on if we get ahead:
 support merging whole blocks of code
 support selecting a line or lines and merging them
+
+### Meeting 2### 
