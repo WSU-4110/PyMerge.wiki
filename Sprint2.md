@@ -24,12 +24,16 @@ support selecting a line or lines and merging them
 Malcolm and Henry meeting again on hash function that Henry implemented. Undo/Redo is hooked up but needs debugging, Malcolm will work on that this weekend. S
 Some bugs discussed:
 * Next/Prev diff causes erroneous highlighted (selection) of random text rather than selecting just the line it scrolled to
-*Table smears when scrolled, Malcolm looking into it (this is a visual glitch, hard to describe)
-*Algorithm takes quite a bit of time/file load times
-*file saves does not work
+* Table smears when scrolled, Malcolm looking into it (this is a visual glitch, hard to describe)
+* Algorithm takes quite a bit of time/file load times
+* file saves does not work
 
 Saular is finishing up status bar stuff. The following events need status messages.
-*user hits any merge button, display “unsaved changes”, and display “changes saved” when save is executed.
-*opening files
-*”’x’ differences found”
-*”file merging” 
+* user hits any merge button, display “unsaved changes”, and display “changes saved” when save is executed.
+* opening files
+* ”’x’ differences found”
+* ”file merging” 
+* when buttons are hiden, display stattus message for a length of time.
+
+Also, good popup boxes are already added. Maybe a few more
+* unsaved changes popup
