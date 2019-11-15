@@ -1,10 +1,8 @@
 ### John
 
-fileOpenDialog.py (1 method)
+mainWindow.py (1 method) hide/show buttons
 
-mainWindow.py (2 methods)
-
-main_table.py (3 methods) undo_last_change, merge_right, merge_left
+main_table.py (5 method) goto_next_diff, goto_prev_diff, merge_left, merge_right, undo_last_change
 
 
 ### Malcolm
