@@ -9,15 +9,9 @@ file_backup.py (7 methods)
 
 ### Saular
 
-mainWindow 
-	openFile
+mainWindow: openFile
 
-Utilities
-	file_writable
-	file_readable
-	valid_file_ext
-	valid_file_size
-	check_paths clear
+Utilities: file_writable, file_readable, valid_file_ext, valid_file_size, check_paths clear
 
 
 ### Henry
