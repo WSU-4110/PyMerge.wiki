@@ -9,6 +9,17 @@ file_backup.py (7 methods)
 
 ### Saular
 
+mainWindow 
+	openFile
+
+Utilities
+	file_writable
+	file_readable
+	valid_file_ext
+	valid_file_size
+	check_paths clear
+
+
 ### Henry
 
 We are using the UnitTest framework
